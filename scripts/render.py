@@ -26,6 +26,9 @@ def check(video):
 
 def render(key, out, music):
     label, code = CITIES[key]
+    manifest = json.loads((ROOT / 'assets.json').read_text(encoding='utf-8'))
+    if any(not (ROOT / rel).is_file() for rel in manifest['cities'][key]['files']):
+        raise SystemExit(f'缺少{label}素材。请先运行 python3 scripts/assets.py {key}')
     out.parent.mkdir(exist_ok=True,parents=True)
     if out.exists() or out.suffix.lower()!='.mp4':
         raise SystemExit('请用 --out 指定新的 MP4 文件名，已有文件会保留。')

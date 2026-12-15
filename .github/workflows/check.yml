@@ -1,0 +1,22 @@
+name: Offline checks
+on: [push, pull_request]
+permissions:
+  contents: read
+
+jobs:
+  check:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          persist-credentials: false
+      - name: Verify the ten city manifests and the offline installer
+        run: python3 -m unittest discover -s tests -v
+      - name: Check script syntax and entry points
+        run: |
+          git ls-files -z 'work/*.sh' | xargs -0 -n 1 bash -n
+          python3 -m compileall -q scripts work
+          python3 scripts/assets.py --list
+          python3 scripts/render.py --list
+          node --check docs/screen.js

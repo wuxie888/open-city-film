@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="theme-color" content="#f7f3ea">
+<title>十城一弧 · Open City Film</title>
+<meta name="description" content="十座中国城市，十部 20 秒短片。点一座城，看一道弧线如何接住下一个镜头。Open-source city films with original foley and bilingual titles.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://wuxie888.github.io/open-city-film/">
+<meta property="og:description" content="点一座城，看一部二十秒短片。十部作品的原画、独立拟音与渲染代码全部开放。">
+<meta property="og:title" content="十城一弧 · Open City Film">
+<meta property="og:image" content="https://wuxie888.github.io/open-city-film/images/cover.jpg">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header>
+<a class="signature" href="./" lang="zh-CN"><img src="mark.svg" width="53" height="48" alt=""><h1>十城一弧<small>OPEN CITY FILM</small></h1></a>
+<nav>
+ <a class="desk" href="https://github.com/wuxie888/open-city-film/releases/download/v1.0.0/open-city-film-720p.mp4" id="whole">下载合辑</a>
+ <a href="https://github.com/wuxie888/open-city-film" target="_blank" rel="noopener">GitHub ↗</a>
+ <button id="lang" type="button" lang="en">EN</button>
+</nav>
+</header>
+<main>
+<section id="stage">
+ <div class="theatre" id="theatre">
+  <video id="film" playsinline preload="metadata" aria-label="十城一弧" poster="images/chongqing.jpg" src="films/chongqing.mp4"></video>
+  <button id="start" type="button" aria-label="播放"><span></span></button>
+  <output id="clock">00:20</output>
+ </div>
+ <article>
+  <div class="label"><span id="number">01 / 10</span><span class="stroke"></span><span id="place">重庆</span></div>
+  <h2 id="title" aria-live="polite">一呼过江</h2>
+  <div id="subtitle" lang="en">One Call Across the River</div>
+  <p id="summary">朝天门的红桥拱起，索道从江面划过。沿着缆绳望过去，洪崖洞亮灯了。</p>
+  <div class="actions"><a id="download" href="films/chongqing.mp4"></a><a id="materials" href="https://github.com/wuxie888/open-city-film/releases"></a></div>
+ </article>
+</section>
+<p role="alert" id="error" hidden></p>
+<section id="selection">
+ <div class="strip"><h3 id="listlabel">十城放映</h3><span class="stroke"></span><button id="continuous" type="button" aria-pressed="true"><span></span><b>连续播放</b></button></div>
+ <div id="cities"></div>
+</section>
+</main>
+<footer><a id="mobilefilm" href="https://github.com/wuxie888/open-city-film/releases/download/v1.0.0/open-city-film-720p.mp4">下载合辑 ↓</a><p id="credit">Open City Film contributors</p><a id="license" href="https://github.com/wuxie888/open-city-film/blob/main/MEDIA.md">CC BY 4.0 ↗</a></footer>
+<noscript>请打开 JavaScript 或<a href="https://github.com/wuxie888/open-city-film/releases">下载影片</a>。</noscript>
+<script src="screen.js"></script>
+</body></html>

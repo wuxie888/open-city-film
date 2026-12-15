@@ -1,0 +1,46 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Baskerville,56,&H00FFFFFF,&HFFFFFFFF,&H76000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.04,Type,,0,0,0,,{\an5\pos(961,116)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Nan’ao Island
+Dialogue: 0,0:00:00.00,0:00:02.04,Type,,0,0,0,,{\an5\pos(963,180)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}南澳岛
+Dialogue: 0,0:00:02.04,0:00:03.24,Type,,0,0,0,,{\an5\pos(961,68)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Fishing Boat
+Dialogue: 0,0:00:02.04,0:00:03.24,Type,,0,0,0,,{\an5\pos(963,132)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}渔舟
+Dialogue: 0,0:00:03.24,0:00:04.40,Type,,0,0,0,,{\an5\pos(961,79)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Guangji Bridge
+Dialogue: 0,0:00:03.24,0:00:04.40,Type,,0,0,0,,{\an5\pos(963,143)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}广济桥
+Dialogue: 0,0:00:04.40,0:00:05.36,Type,,0,0,0,,{\an5\pos(961,118)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Gilt Woodcarving
+Dialogue: 0,0:00:04.40,0:00:05.36,Type,,0,0,0,,{\an5\pos(963,182)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}金漆木雕
+Dialogue: 0,0:00:05.36,0:00:06.32,Type,,0,0,0,,{\an5\pos(961,110)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Porcelain Mosaic
+Dialogue: 0,0:00:05.36,0:00:06.32,Type,,0,0,0,,{\an5\pos(963,174)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}嵌瓷
+Dialogue: 0,0:00:06.32,0:00:07.24,Type,,0,0,0,,{\an5\pos(961,93)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Chaozhou Embroidery
+Dialogue: 0,0:00:06.32,0:00:07.24,Type,,0,0,0,,{\an5\pos(963,157)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}潮绣
+Dialogue: 0,0:00:07.24,0:00:08.92,Type,,0,0,0,,{\an5\pos(961,130)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Chaozhou Opera
+Dialogue: 0,0:00:07.24,0:00:08.92,Type,,0,0,0,,{\an5\pos(963,194)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}潮剧
+Dialogue: 0,0:00:08.92,0:00:10.80,Type,,0,0,0,,{\an5\pos(961,119)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Yingge Dance
+Dialogue: 0,0:00:08.92,0:00:10.80,Type,,0,0,0,,{\an5\pos(963,183)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}英歌
+Dialogue: 0,0:00:10.80,0:00:11.48,Type,,0,0,0,,{\an5\pos(961,116)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Lantern Light
+Dialogue: 0,0:00:10.80,0:00:11.48,Type,,0,0,0,,{\an5\pos(963,180)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}上灯
+Dialogue: 0,0:00:11.48,0:00:12.44,Type,,0,0,0,,{\an5\pos(961,101)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Claypot Congee
+Dialogue: 0,0:00:11.48,0:00:12.44,Type,,0,0,0,,{\an5\pos(963,165)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}砂锅粥
+Dialogue: 0,0:00:12.44,0:00:13.36,Type,,0,0,0,,{\an5\pos(961,114)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Beef Balls
+Dialogue: 0,0:00:12.44,0:00:13.36,Type,,0,0,0,,{\an5\pos(963,178)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}牛肉丸
+Dialogue: 0,0:00:13.36,0:00:14.32,Type,,0,0,0,,{\an5\pos(961,114)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Oyster Omelette
+Dialogue: 0,0:00:13.36,0:00:14.32,Type,,0,0,0,,{\an5\pos(963,178)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}蚝烙
+Dialogue: 0,0:00:14.32,0:00:15.24,Type,,0,0,0,,{\an5\pos(961,115)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Phoenix Mountains
+Dialogue: 0,0:00:14.32,0:00:15.24,Type,,0,0,0,,{\an5\pos(963,179)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}凤凰山
+Dialogue: 0,0:00:15.24,0:00:16.44,Type,,0,0,0,,{\an5\pos(961,136)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Dancong Oolong
+Dialogue: 0,0:00:15.24,0:00:16.44,Type,,0,0,0,,{\an5\pos(963,200)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}凤凰单丛
+Dialogue: 0,0:00:16.44,0:00:17.60,Type,,0,0,0,,{\an5\pos(961,100)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Gongfu Tea
+Dialogue: 0,0:00:16.44,0:00:17.60,Type,,0,0,0,,{\an5\pos(963,164)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}工夫茶
+Dialogue: 0,0:00:17.60,0:00:20.00,Type,,0,0,0,,{\an5\pos(970,152)\fnSongti SC\fs106\fsp19.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}潮声入席
+Dialogue: 0,0:00:17.60,0:00:20.00,Type,,0,0,0,,{\an5\pos(962,248)\fnBaskerville\fs57\fsp3.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}Chaoshan

@@ -1,0 +1,48 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Baskerville,56,&H00FFFFFF,&HFFFFFFFF,&H76000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.24,Type,,0,0,0,,{\an5\pos(961,106)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}City Gate
+Dialogue: 0,0:00:00.00,0:00:01.24,Type,,0,0,0,,{\an5\pos(963,170)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}长安城门
+Dialogue: 0,0:00:01.24,0:00:03.12,Type,,0,0,0,,{\an5\pos(961,96)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Cycling the City Wall
+Dialogue: 0,0:00:01.24,0:00:03.12,Type,,0,0,0,,{\an5\pos(963,160)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}骑行城墙
+Dialogue: 0,0:00:03.12,0:00:04.20,Type,,0,0,0,,{\an5\pos(961,119)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Mount Li
+Dialogue: 0,0:00:03.12,0:00:04.20,Type,,0,0,0,,{\an5\pos(963,183)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}骊山
+Dialogue: 0,0:00:04.20,0:00:05.08,Type,,0,0,0,,{\an5\pos(961,120)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Loess
+Dialogue: 0,0:00:04.20,0:00:05.08,Type,,0,0,0,,{\an5\pos(963,184)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}黄土
+Dialogue: 0,0:00:05.08,0:00:06.80,Type,,0,0,0,,{\an5\pos(961,77)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Terracotta Warriors
+Dialogue: 0,0:00:05.08,0:00:06.80,Type,,0,0,0,,{\an5\pos(963,141)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}兵马俑
+Dialogue: 0,0:00:06.80,0:00:07.84,Type,,0,0,0,,{\an5\pos(961,107)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Bronze Chariot
+Dialogue: 0,0:00:06.80,0:00:07.84,Type,,0,0,0,,{\an5\pos(963,171)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}铜车马
+Dialogue: 0,0:00:07.84,0:00:08.68,Type,,0,0,0,,{\an5\pos(961,110)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Tang Brocade
+Dialogue: 0,0:00:07.84,0:00:08.68,Type,,0,0,0,,{\an5\pos(963,174)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}唐锦
+Dialogue: 0,0:00:08.68,0:00:09.28,Type,,0,0,0,,{\an5\pos(961,103)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Pipa
+Dialogue: 0,0:00:08.68,0:00:09.28,Type,,0,0,0,,{\an5\pos(963,167)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}琵琶
+Dialogue: 0,0:00:09.28,0:00:10.52,Type,,0,0,0,,{\an5\pos(961,67)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Shaanxi Shadow Play
+Dialogue: 0,0:00:09.28,0:00:10.52,Type,,0,0,0,,{\an5\pos(963,131)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}陕西皮影
+Dialogue: 0,0:00:10.52,0:00:11.24,Type,,0,0,0,,{\an5\pos(961,95)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Chilli Oil
+Dialogue: 0,0:00:10.52,0:00:11.24,Type,,0,0,0,,{\an5\pos(963,159)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}油泼辣子
+Dialogue: 0,0:00:11.24,0:00:11.80,Type,,0,0,0,,{\an5\pos(961,93)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Liangpi
+Dialogue: 0,0:00:11.24,0:00:11.80,Type,,0,0,0,,{\an5\pos(963,157)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}凉皮
+Dialogue: 0,0:00:11.80,0:00:12.40,Type,,0,0,0,,{\an5\pos(961,92)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Roujiamo
+Dialogue: 0,0:00:11.80,0:00:12.40,Type,,0,0,0,,{\an5\pos(963,156)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}肉夹馍
+Dialogue: 0,0:00:12.40,0:00:12.96,Type,,0,0,0,,{\an5\pos(961,95)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Flatbread
+Dialogue: 0,0:00:12.40,0:00:12.96,Type,,0,0,0,,{\an5\pos(963,159)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}烙饼
+Dialogue: 0,0:00:12.96,0:00:14.04,Type,,0,0,0,,{\an5\pos(961,107)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Evening Bell
+Dialogue: 0,0:00:12.96,0:00:14.04,Type,,0,0,0,,{\an5\pos(963,171)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}暮钟
+Dialogue: 0,0:00:14.04,0:00:15.24,Type,,0,0,0,,{\an5\pos(961,97)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Lantern
+Dialogue: 0,0:00:14.04,0:00:15.24,Type,,0,0,0,,{\an5\pos(963,161)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}花灯
+Dialogue: 0,0:00:15.24,0:00:17.24,Type,,0,0,0,,{\an5\pos(961,133)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Moon over the Ramparts
+Dialogue: 0,0:00:15.24,0:00:17.24,Type,,0,0,0,,{\an5\pos(963,197)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}城楼月色
+Dialogue: 0,0:00:17.44,0:00:20.00,Type,,0,0,0,,{\an5\pos(970,151)\fnSongti SC\fs106\fsp19.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}长安月出
+Dialogue: 0,0:00:17.44,0:00:20.00,Type,,0,0,0,,{\an5\pos(962,247)\fnBaskerville\fs57\fsp3.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}Xi'an

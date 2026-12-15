@@ -1,0 +1,44 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Baskerville,56,&H00FFFFFF,&HFFFFFFFF,&H76000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.72,Type,,0,0,0,,{\an5\pos(961,104)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Watch Drum
+Dialogue: 0,0:00:00.00,0:00:01.72,Type,,0,0,0,,{\an5\pos(963,168)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}更鼓
+Dialogue: 0,0:00:01.72,0:00:03.08,Type,,0,0,0,,{\an5\pos(961,177)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}Snow on the Wall
+Dialogue: 0,0:00:01.72,0:00:03.08,Type,,0,0,0,,{\an5\pos(963,241)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}城砖覆雪
+Dialogue: 0,0:00:03.08,0:00:03.96,Type,,0,0,0,,{\an5\pos(961,135)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Imperial Tiles
+Dialogue: 0,0:00:03.08,0:00:03.96,Type,,0,0,0,,{\an5\pos(963,199)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}宫瓦
+Dialogue: 0,0:00:03.96,0:00:05.28,Type,,0,0,0,,{\an5\pos(961,148)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Brass Door Stud
+Dialogue: 0,0:00:03.96,0:00:05.28,Type,,0,0,0,,{\an5\pos(963,212)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}铜门钉
+Dialogue: 0,0:00:05.28,0:00:07.48,Type,,0,0,0,,{\an5\pos(961,143)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}Pigeon Whistles
+Dialogue: 0,0:00:05.28,0:00:07.48,Type,,0,0,0,,{\an5\pos(963,207)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}鸽哨
+Dialogue: 0,0:00:07.48,0:00:08.36,Type,,0,0,0,,{\an5\pos(961,119)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Bicycle Bell
+Dialogue: 0,0:00:07.48,0:00:08.36,Type,,0,0,0,,{\an5\pos(963,183)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}胡同车铃
+Dialogue: 0,0:00:08.36,0:00:09.92,Type,,0,0,0,,{\an5\pos(961,144)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Street Snacks
+Dialogue: 0,0:00:08.36,0:00:09.92,Type,,0,0,0,,{\an5\pos(963,208)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}胡同小吃
+Dialogue: 0,0:00:09.92,0:00:11.00,Type,,0,0,0,,{\an5\pos(961,143)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Peking Duck
+Dialogue: 0,0:00:09.92,0:00:11.00,Type,,0,0,0,,{\an5\pos(963,207)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}吊炉烤鸭
+Dialogue: 0,0:00:11.00,0:00:11.68,Type,,0,0,0,,{\an5\pos(961,101)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Copper Hot Pot
+Dialogue: 0,0:00:11.00,0:00:11.68,Type,,0,0,0,,{\an5\pos(963,165)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}铜锅涮肉
+Dialogue: 0,0:00:11.68,0:00:12.32,Type,,0,0,0,,{\an5\pos(961,123)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Gaiwan Tea
+Dialogue: 0,0:00:11.68,0:00:12.32,Type,,0,0,0,,{\an5\pos(963,187)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}盖碗茶
+Dialogue: 0,0:00:12.32,0:00:14.08,Type,,0,0,0,,{\an5\pos(961,104)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Peking Opera
+Dialogue: 0,0:00:12.32,0:00:14.08,Type,,0,0,0,,{\an5\pos(963,168)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}京戏
+Dialogue: 0,0:00:14.08,0:00:15.16,Type,,0,0,0,,{\an5\pos(961,132)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Beijing Crafts
+Dialogue: 0,0:00:14.08,0:00:15.16,Type,,0,0,0,,{\an5\pos(963,196)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}京作
+Dialogue: 0,0:00:15.16,0:00:16.04,Type,,0,0,0,,{\an5\pos(961,125)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Red Lantern
+Dialogue: 0,0:00:15.16,0:00:16.04,Type,,0,0,0,,{\an5\pos(963,189)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}红灯笼
+Dialogue: 0,0:00:16.04,0:00:17.40,Type,,0,0,0,,{\an5\pos(961,132)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Drum Tower
+Dialogue: 0,0:00:16.04,0:00:17.40,Type,,0,0,0,,{\an5\pos(963,196)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}鼓楼
+Dialogue: 0,0:00:17.56,0:00:20.00,Type,,0,0,0,,{\an5\pos(970,152)\fnSongti SC\fs106\fsp19.0\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0\fad(390,0)}鼓楼听京
+Dialogue: 0,0:00:17.56,0:00:20.00,Type,,0,0,0,,{\an5\pos(962,248)\fnBaskerville\fs57\fsp3.0\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0\fad(390,0)}Beijing

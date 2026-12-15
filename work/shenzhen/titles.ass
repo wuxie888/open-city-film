@@ -1,0 +1,42 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Baskerville,56,&H00FFFFFF,&HFFFFFFFF,&H76000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.40,Type,,0,0,0,,{\an5\pos(961,132)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Mirs Bay
+Dialogue: 0,0:00:00.00,0:00:01.40,Type,,0,0,0,,{\an5\pos(963,196)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}大鹏湾
+Dialogue: 0,0:00:01.40,0:00:03.12,Type,,0,0,0,,{\an5\pos(961,125)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Sea Spray
+Dialogue: 0,0:00:01.40,0:00:03.12,Type,,0,0,0,,{\an5\pos(963,189)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}浪花
+Dialogue: 0,0:00:03.12,0:00:04.56,Type,,0,0,0,,{\an5\pos(961,112)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Fishing Harbour
+Dialogue: 0,0:00:03.12,0:00:04.56,Type,,0,0,0,,{\an5\pos(963,176)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}渔港
+Dialogue: 0,0:00:04.56,0:00:06.20,Type,,0,0,0,,{\an5\pos(961,113)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Fish Market
+Dialogue: 0,0:00:04.56,0:00:06.20,Type,,0,0,0,,{\an5\pos(963,177)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}渔市
+Dialogue: 0,0:00:06.20,0:00:07.08,Type,,0,0,0,,{\an5\pos(961,132)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Dapeng Fortress
+Dialogue: 0,0:00:06.20,0:00:07.08,Type,,0,0,0,,{\an5\pos(963,196)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}大鹏所城
+Dialogue: 0,0:00:07.08,0:00:07.72,Type,,0,0,0,,{\an5\pos(961,102)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Bougainvillea
+Dialogue: 0,0:00:07.08,0:00:07.72,Type,,0,0,0,,{\an5\pos(963,166)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}簕杜鹃
+Dialogue: 0,0:00:07.72,0:00:09.36,Type,,0,0,0,,{\an5\pos(961,110)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Nanshan Lychee
+Dialogue: 0,0:00:07.72,0:00:09.36,Type,,0,0,0,,{\an5\pos(963,174)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}南山荔枝
+Dialogue: 0,0:00:09.36,0:00:11.84,Type,,0,0,0,,{\an5\pos(961,118)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Huaqiangbei
+Dialogue: 0,0:00:09.36,0:00:11.84,Type,,0,0,0,,{\an5\pos(963,182)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}华强北
+Dialogue: 0,0:00:11.84,0:00:13.60,Type,,0,0,0,,{\an5\pos(961,117)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Microelectronics
+Dialogue: 0,0:00:11.84,0:00:13.60,Type,,0,0,0,,{\an5\pos(963,181)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}微电子
+Dialogue: 0,0:00:13.60,0:00:14.44,Type,,0,0,0,,{\an5\pos(961,143)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Optical Fibre
+Dialogue: 0,0:00:13.60,0:00:14.44,Type,,0,0,0,,{\an5\pos(963,207)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}光纤
+Dialogue: 0,0:00:14.44,0:00:15.32,Type,,0,0,0,,{\an5\pos(961,116)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Yantian Port
+Dialogue: 0,0:00:14.44,0:00:15.32,Type,,0,0,0,,{\an5\pos(963,180)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}盐田港
+Dialogue: 0,0:00:15.32,0:00:16.08,Type,,0,0,0,,{\an5\pos(961,139)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Qianhai
+Dialogue: 0,0:00:15.32,0:00:16.08,Type,,0,0,0,,{\an5\pos(963,203)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}前海
+Dialogue: 0,0:00:16.08,0:00:17.08,Type,,0,0,0,,{\an5\pos(961,111)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Bay Glory
+Dialogue: 0,0:00:16.08,0:00:17.08,Type,,0,0,0,,{\an5\pos(963,175)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}湾区之光
+Dialogue: 0,0:00:17.20,0:00:20.00,Type,,0,0,0,,{\an5\pos(970,153)\fnSongti SC\fs106\fsp19.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}潮起鹏城
+Dialogue: 0,0:00:17.20,0:00:20.00,Type,,0,0,0,,{\an5\pos(962,249)\fnBaskerville\fs57\fsp3.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}Shenzhen

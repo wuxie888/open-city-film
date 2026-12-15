@@ -1,0 +1,40 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Baskerville,56,&H00FFFFFF,&HFFFFFFFF,&H76000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.40,Type,,0,0,0,,{\an5\pos(961,185)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}A Grain of Sand
+Dialogue: 0,0:00:00.00,0:00:01.40,Type,,0,0,0,,{\an5\pos(963,249)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}一粒沙
+Dialogue: 0,0:00:01.40,0:00:02.40,Type,,0,0,0,,{\an5\pos(961,192)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}Mingsha Dunes
+Dialogue: 0,0:00:01.40,0:00:02.40,Type,,0,0,0,,{\an5\pos(963,256)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}鸣沙山
+Dialogue: 0,0:00:02.40,0:00:05.08,Type,,0,0,0,,{\an5\pos(961,169)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}Silk Road Caravan
+Dialogue: 0,0:00:02.40,0:00:05.08,Type,,0,0,0,,{\an5\pos(963,233)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}丝路驼队
+Dialogue: 0,0:00:05.08,0:00:05.92,Type,,0,0,0,,{\an5\pos(961,156)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Camel Bell
+Dialogue: 0,0:00:05.08,0:00:05.92,Type,,0,0,0,,{\an5\pos(963,220)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}驼铃
+Dialogue: 0,0:00:05.92,0:00:07.00,Type,,0,0,0,,{\an5\pos(961,156)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Pipa
+Dialogue: 0,0:00:05.92,0:00:07.00,Type,,0,0,0,,{\an5\pos(963,220)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}琵琶
+Dialogue: 0,0:00:07.00,0:00:08.08,Type,,0,0,0,,{\an5\pos(961,133)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}Mogao Caves
+Dialogue: 0,0:00:07.00,0:00:08.08,Type,,0,0,0,,{\an5\pos(963,197)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}莫高窟
+Dialogue: 0,0:00:08.08,0:00:09.16,Type,,0,0,0,,{\an5\pos(961,133)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Mogao Caves
+Dialogue: 0,0:00:08.08,0:00:09.16,Type,,0,0,0,,{\an5\pos(963,197)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}莫高窟
+Dialogue: 0,0:00:09.16,0:00:11.16,Type,,0,0,0,,{\an5\pos(961,161)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Mineral Pigments
+Dialogue: 0,0:00:09.16,0:00:11.16,Type,,0,0,0,,{\an5\pos(963,225)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}矿物颜料
+Dialogue: 0,0:00:11.16,0:00:12.16,Type,,0,0,0,,{\an5\pos(961,154)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}Azurite
+Dialogue: 0,0:00:11.16,0:00:12.16,Type,,0,0,0,,{\an5\pos(963,218)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}石青入水
+Dialogue: 0,0:00:12.16,0:00:13.32,Type,,0,0,0,,{\an5\pos(961,145)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Lotus Ceiling
+Dialogue: 0,0:00:12.16,0:00:13.32,Type,,0,0,0,,{\an5\pos(963,209)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}莲花藻井
+Dialogue: 0,0:00:13.32,0:00:15.84,Type,,0,0,0,,{\an5\pos(961,160)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Flying Ribbons
+Dialogue: 0,0:00:13.32,0:00:15.84,Type,,0,0,0,,{\an5\pos(963,224)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}飞天衣带
+Dialogue: 0,0:00:15.84,0:00:17.52,Type,,0,0,0,,{\an5\pos(961,174)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}Stars over the Dunes
+Dialogue: 0,0:00:15.84,0:00:17.52,Type,,0,0,0,,{\an5\pos(963,238)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0}沙海星河
+Dialogue: 0,0:00:17.72,0:00:20.00,Type,,0,0,0,,{\an5\pos(970,202)\fnSongti SC\fs109\fsp19.0\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0\fad(390,0)}沙中一色
+Dialogue: 0,0:00:17.72,0:00:20.00,Type,,0,0,0,,{\an5\pos(962,298)\fnBaskerville\fs58\fsp3.0\1c&HDDF3FF&\3c&H0F0703&\3a&H69&\bord2.6\blur6\shad0\fad(390,0)}Dunhuang

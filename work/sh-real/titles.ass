@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Baskerville,56,&H00FFFFFF,&HFFFFFFFF,&H76000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:02.40,Type,,0,0,0,,{\an5\pos(961,153)\fnBaskerville\fs62\fsp1.15\1c&HE3F5FF&\3c&H0F0703&\3a&H2D&\bord5.2\blur8\shad0}Bund Clock Tower
+Dialogue: 0,0:00:00.00,0:00:02.40,Type,,0,0,0,,{\an5\pos(963,216)\fnSongti SC\fs44\fsp5.1\1c&HE3F5FF&\3c&H0F0703&\3a&H2D&\bord5.2\blur8\shad0}外滩钟楼
+Dialogue: 0,0:00:02.40,0:00:03.64,Type,,0,0,0,,{\an5\pos(961,220)\fnBaskerville\fs62\fsp1.15\1c&H271911&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}Huangpu Ferry
+Dialogue: 0,0:00:02.40,0:00:03.64,Type,,0,0,0,,{\an5\pos(963,283)\fnSongti SC\fs44\fsp5.1\1c&H271911&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}浦江轮渡
+Dialogue: 0,0:00:03.64,0:00:05.56,Type,,0,0,0,,{\an5\pos(961,109)\fnBaskerville\fs62\fsp1.15\1c&HE3F5FF&\3c&H0F0703&\3a&H2D&\bord5.2\blur8\shad0}Rain on the Porthole
+Dialogue: 0,0:00:03.64,0:00:05.56,Type,,0,0,0,,{\an5\pos(963,172)\fnSongti SC\fs44\fsp5.1\1c&HE3F5FF&\3c&H0F0703&\3a&H2D&\bord5.2\blur8\shad0}雨中舷窗
+Dialogue: 0,0:00:05.56,0:00:06.84,Type,,0,0,0,,{\an5\pos(961,129)\fnBaskerville\fs62\fsp1.15\1c&H271911&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}Bicycle in the Lanes
+Dialogue: 0,0:00:05.56,0:00:06.84,Type,,0,0,0,,{\an5\pos(963,192)\fnSongti SC\fs44\fsp5.1\1c&H271911&\3c&HFFFBF4&\3a&H86&\bord2.9\blur6\shad0}弄堂单车
+Dialogue: 0,0:00:06.84,0:00:08.72,Type,,0,0,0,,{\an5\pos(961,118)\fnBaskerville\fs62\fsp1.15\1c&HE3F5FF&\3c&H0F0703&\3a&H2D&\bord5.2\blur8\shad0}Wukang Road
+Dialogue: 0,0:00:06.84,0:00:08.72,Type,,0,0,0,,{\an5\pos(963,181)\fnSongti SC\fs44\fsp5.1\1c&HE3F5FF&\3c&H0F0703&\3a&H2D&\bord5.2\blur8\shad0}武康路
+Dialogue: 0,0:00:08.72,0:00:10.24,Type,,0,0,0,,{\an5\pos(961,159)\fnBaskerville\fs62\fsp1.15\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}Coffeehouse
+Dialogue: 0,0:00:08.72,0:00:10.24,Type,,0,0,0,,{\an5\pos(963,222)\fnSongti SC\fs44\fsp5.1\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}咖啡馆
+Dialogue: 0,0:00:10.24,0:00:11.36,Type,,0,0,0,,{\an5\pos(961,151)\fnBaskerville\fs62\fsp1.15\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}Vinyl Record
+Dialogue: 0,0:00:10.24,0:00:11.36,Type,,0,0,0,,{\an5\pos(963,214)\fnSongti SC\fs44\fsp5.1\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}黑胶唱片
+Dialogue: 0,0:00:11.36,0:00:12.64,Type,,0,0,0,,{\an5\pos(961,157)\fnBaskerville\fs62\fsp1.15\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}Jazz Club
+Dialogue: 0,0:00:11.36,0:00:12.64,Type,,0,0,0,,{\an5\pos(963,220)\fnSongti SC\fs44\fsp5.1\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}爵士乐
+Dialogue: 0,0:00:12.64,0:00:13.96,Type,,0,0,0,,{\an5\pos(961,168)\fnBaskerville\fs62\fsp1.15\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}Qipao
+Dialogue: 0,0:00:12.64,0:00:13.96,Type,,0,0,0,,{\an5\pos(963,231)\fnSongti SC\fs44\fsp5.1\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}旗袍
+Dialogue: 0,0:00:13.96,0:00:15.40,Type,,0,0,0,,{\an5\pos(961,163)\fnBaskerville\fs62\fsp1.15\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}Pearls & Mirrors
+Dialogue: 0,0:00:13.96,0:00:15.40,Type,,0,0,0,,{\an5\pos(963,226)\fnSongti SC\fs44\fsp5.1\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0}珠光镜影
+Dialogue: 0,0:00:15.40,0:00:16.52,Type,,0,0,0,,{\an5\pos(961,144)\fnBaskerville\fs62\fsp1.15\1c&HE3F5FF&\3c&H0F0703&\3a&H2D&\bord5.2\blur8\shad0}Oriental Pearl
+Dialogue: 0,0:00:15.40,0:00:16.52,Type,,0,0,0,,{\an5\pos(963,207)\fnSongti SC\fs44\fsp5.1\1c&HE3F5FF&\3c&H0F0703&\3a&H2D&\bord5.2\blur8\shad0}东方明珠
+Dialogue: 0,0:00:17.36,0:00:20.00,Type,,0,0,0,,{\an5\pos(969,217)\fnSongti SC\fs106\fsp18.0\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0\fad(360,0)}浦江圆舞曲
+Dialogue: 0,0:00:17.36,0:00:20.00,Type,,0,0,0,,{\an5\pos(962,310)\fnBaskerville\fs56\fsp3.0\1c&HE3F5FF&\3c&H0F0703&\3a&H52&\bord2.9\blur5\shad0\fad(360,0)}Shanghai

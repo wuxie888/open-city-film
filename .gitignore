@@ -1,0 +1,18 @@
+.DS_Store
+*.pyc
+__pycache__/
+.env
+.env.*
+/exports/
+.city-*/
+# Downloaded from the release manifest
+/work/**/*.png
+/work/**/effects.wav
+/cities/chongqing/stills/
+# Local build output
+/work/**/frames/
+/work/**/run
+/work/**/view/
+/work/**/test/
+*.zip
+*.tmp

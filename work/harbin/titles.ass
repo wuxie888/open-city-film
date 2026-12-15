@@ -1,0 +1,50 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Baskerville,56,&H00FFFFFF,&HFFFFFFFF,&H76000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.24,Type,,0,0,0,,{\an5\pos(961,116)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Songhua River
+Dialogue: 0,0:00:00.00,0:00:01.24,Type,,0,0,0,,{\an5\pos(963,180)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}松花江
+Dialogue: 0,0:00:01.24,0:00:03.12,Type,,0,0,0,,{\an5\pos(961,113)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}River Ice
+Dialogue: 0,0:00:01.24,0:00:03.12,Type,,0,0,0,,{\an5\pos(963,177)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}江冰
+Dialogue: 0,0:00:03.12,0:00:04.08,Type,,0,0,0,,{\an5\pos(961,103)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Sled
+Dialogue: 0,0:00:03.12,0:00:04.08,Type,,0,0,0,,{\an5\pos(963,167)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}雪橇
+Dialogue: 0,0:00:04.08,0:00:05.00,Type,,0,0,0,,{\an5\pos(961,96)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Railway Bridge
+Dialogue: 0,0:00:04.08,0:00:05.00,Type,,0,0,0,,{\an5\pos(963,160)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}松花江铁路桥
+Dialogue: 0,0:00:05.00,0:00:06.00,Type,,0,0,0,,{\an5\pos(961,109)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Central Street
+Dialogue: 0,0:00:05.00,0:00:06.00,Type,,0,0,0,,{\an5\pos(963,173)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}中央大街
+Dialogue: 0,0:00:06.00,0:00:07.08,Type,,0,0,0,,{\an5\pos(961,92)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Stained Glass
+Dialogue: 0,0:00:06.00,0:00:07.08,Type,,0,0,0,,{\an5\pos(963,156)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}彩窗
+Dialogue: 0,0:00:07.08,0:00:07.92,Type,,0,0,0,,{\an5\pos(961,94)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Frost
+Dialogue: 0,0:00:07.08,0:00:07.92,Type,,0,0,0,,{\an5\pos(963,158)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}冰花
+Dialogue: 0,0:00:07.92,0:00:08.80,Type,,0,0,0,,{\an5\pos(961,91)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Accordion
+Dialogue: 0,0:00:07.92,0:00:08.80,Type,,0,0,0,,{\an5\pos(963,155)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}手风琴
+Dialogue: 0,0:00:08.80,0:00:09.76,Type,,0,0,0,,{\an5\pos(961,91)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Cello
+Dialogue: 0,0:00:08.80,0:00:09.76,Type,,0,0,0,,{\an5\pos(963,155)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}大提琴
+Dialogue: 0,0:00:09.76,0:00:10.52,Type,,0,0,0,,{\an5\pos(961,116)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Bread Oven
+Dialogue: 0,0:00:09.76,0:00:10.52,Type,,0,0,0,,{\an5\pos(963,180)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}面包炉
+Dialogue: 0,0:00:10.52,0:00:11.16,Type,,0,0,0,,{\an5\pos(961,101)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Daleba Bread
+Dialogue: 0,0:00:10.52,0:00:11.16,Type,,0,0,0,,{\an5\pos(963,165)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}大列巴
+Dialogue: 0,0:00:11.16,0:00:11.92,Type,,0,0,0,,{\an5\pos(961,102)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Harbin Sausage
+Dialogue: 0,0:00:11.16,0:00:11.92,Type,,0,0,0,,{\an5\pos(963,166)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}红肠
+Dialogue: 0,0:00:11.92,0:00:12.84,Type,,0,0,0,,{\an5\pos(961,93)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Dumplings
+Dialogue: 0,0:00:11.92,0:00:12.84,Type,,0,0,0,,{\an5\pos(963,157)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}饺子
+Dialogue: 0,0:00:12.84,0:00:13.80,Type,,0,0,0,,{\an5\pos(1218,89)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Street Lamp
+Dialogue: 0,0:00:12.84,0:00:13.80,Type,,0,0,0,,{\an5\pos(1220,153)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}街灯
+Dialogue: 0,0:00:13.80,0:00:14.76,Type,,0,0,0,,{\an5\pos(490,101)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}River Cableway
+Dialogue: 0,0:00:13.80,0:00:14.76,Type,,0,0,0,,{\an5\pos(492,165)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}跨江索道
+Dialogue: 0,0:00:14.76,0:00:15.84,Type,,0,0,0,,{\an5\pos(961,96)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Ferris Wheel
+Dialogue: 0,0:00:14.76,0:00:15.84,Type,,0,0,0,,{\an5\pos(963,160)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}摩天轮
+Dialogue: 0,0:00:15.84,0:00:17.08,Type,,0,0,0,,{\an5\pos(961,85)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Ice Lantern
+Dialogue: 0,0:00:15.84,0:00:17.08,Type,,0,0,0,,{\an5\pos(963,149)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}冰灯
+Dialogue: 0,0:00:17.84,0:00:20.00,Type,,0,0,0,,{\an5\pos(970,156)\fnSongti SC\fs106\fsp19.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}江心一盏灯
+Dialogue: 0,0:00:17.84,0:00:20.00,Type,,0,0,0,,{\an5\pos(962,252)\fnBaskerville\fs57\fsp3.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}Harbin

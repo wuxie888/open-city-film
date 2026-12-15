@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Baskerville,56,&H00FFFFFF,&HFFFFFFFF,&H76000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.68,Type,,0,0,0,,{\an5\pos(961,279)\fnBaskerville\fs65\fsp1.12\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}Chaotianmen Bridge
+Dialogue: 0,0:00:00.00,0:00:01.68,Type,,0,0,0,,{\an5\pos(962,345)\fnSongti SC\fs45\fsp5.0\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}朝天门大桥
+Dialogue: 0,0:00:01.68,0:00:02.68,Type,,0,0,0,,{\an5\pos(961,251)\fnBaskerville\fs65\fsp1.12\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}Mooring Rope
+Dialogue: 0,0:00:01.68,0:00:02.68,Type,,0,0,0,,{\an5\pos(962,317)\fnSongti SC\fs45\fsp5.0\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}江边系缆
+Dialogue: 0,0:00:02.68,0:00:03.48,Type,,0,0,0,,{\an5\pos(961,251)\fnBaskerville\fs65\fsp1.12\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}Steel Cable
+Dialogue: 0,0:00:02.68,0:00:03.48,Type,,0,0,0,,{\an5\pos(962,317)\fnSongti SC\fs45\fsp5.0\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}钢缆
+Dialogue: 0,0:00:03.48,0:00:05.44,Type,,0,0,0,,{\an5\pos(961,223)\fnBaskerville\fs65\fsp1.12\1c&HDDF5FF&\3c&H120D06&\3a&H3A&\bord3.6\blur6\shad0}Liziba Station
+Dialogue: 0,0:00:03.48,0:00:05.44,Type,,0,0,0,,{\an5\pos(962,289)\fnSongti SC\fs45\fsp5.0\1c&HDDF5FF&\3c&H120D06&\3a&H3A&\bord3.6\blur6\shad0}李子坝
+Dialogue: 0,0:00:05.44,0:00:06.32,Type,,0,0,0,,{\an5\pos(961,251)\fnBaskerville\fs65\fsp1.12\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}Yellow Cab
+Dialogue: 0,0:00:05.44,0:00:06.32,Type,,0,0,0,,{\an5\pos(962,317)\fnSongti SC\fs45\fsp5.0\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}小黄车
+Dialogue: 0,0:00:06.32,0:00:08.96,Type,,0,0,0,,{\an5\pos(961,220)\fnBaskerville\fs65\fsp1.12\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}Yangtze Cableway
+Dialogue: 0,0:00:06.32,0:00:08.96,Type,,0,0,0,,{\an5\pos(962,286)\fnSongti SC\fs45\fsp5.0\1c&H281E18&\3c&HFFEFE5&\3a&H5A&\bord2.3\blur5\shad0}长江索道
+Dialogue: 0,0:00:08.96,0:00:10.28,Type,,0,0,0,,{\an5\pos(961,226)\fnBaskerville\fs65\fsp1.12\1c&HDDF5FF&\3c&H120D06&\3a&H3A&\bord3.6\blur6\shad0}Teahouse
+Dialogue: 0,0:00:08.96,0:00:10.28,Type,,0,0,0,,{\an5\pos(962,292)\fnSongti SC\fs45\fsp5.0\1c&HDDF5FF&\3c&H120D06&\3a&H3A&\bord3.6\blur6\shad0}老茶馆
+Dialogue: 0,0:00:10.28,0:00:12.36,Type,,0,0,0,,{\an5\pos(961,238)\fnBaskerville\fs65\fsp1.12\1c&HDDF5FF&\3c&H120D06&\3a&H3A&\bord3.6\blur6\shad0}Flavours of Chongqing
+Dialogue: 0,0:00:10.28,0:00:12.36,Type,,0,0,0,,{\an5\pos(962,304)\fnSongti SC\fs45\fsp5.0\1c&HDDF5FF&\3c&H120D06&\3a&H3A&\bord3.6\blur6\shad0}江湖味
+Dialogue: 0,0:00:12.36,0:00:13.80,Type,,0,0,0,,{\an5\pos(961,251)\fnBaskerville\fs65\fsp1.12\1c&HDDF5FF&\3c&H120D06&\3a&H5A&\bord2.3\blur5\shad0}Lights at Dusk
+Dialogue: 0,0:00:12.36,0:00:13.80,Type,,0,0,0,,{\an5\pos(962,317)\fnSongti SC\fs45\fsp5.0\1c&HDDF5FF&\3c&H120D06&\3a&H5A&\bord2.3\blur5\shad0}锣响灯明
+Dialogue: 0,0:00:13.80,0:00:15.28,Type,,0,0,0,,{\an5\pos(961,241)\fnBaskerville\fs65\fsp1.12\1c&HDDF5FF&\3c&H120D06&\3a&H5A&\bord2.3\blur5\shad0}A Single Lantern
+Dialogue: 0,0:00:13.80,0:00:15.28,Type,,0,0,0,,{\an5\pos(962,307)\fnSongti SC\fs45\fsp5.0\1c&HDDF5FF&\3c&H120D06&\3a&H5A&\bord2.3\blur5\shad0}一盏灯
+Dialogue: 0,0:00:15.28,0:00:17.24,Type,,0,0,0,,{\an5\pos(961,251)\fnBaskerville\fs65\fsp1.12\1c&HDDF5FF&\3c&H120D06&\3a&H5A&\bord2.3\blur5\shad0\fad(110,220)}Hongya Cave
+Dialogue: 0,0:00:15.28,0:00:17.24,Type,,0,0,0,,{\an5\pos(962,317)\fnSongti SC\fs45\fsp5.0\1c&HDDF5FF&\3c&H120D06&\3a&H5A&\bord2.3\blur5\shad0\fad(110,220)}洪崖洞
+Dialogue: 0,0:00:17.64,0:00:20.00,Type,,0,0,0,,{\an5\pos(970,209)\fnSongti SC\fs101\fsp19.0\1c&HDDF5FF&\3c&H120D06&\3a&H5A&\bord2.3\blur5\shad0\fad(380,0)}一呼过江
+Dialogue: 0,0:00:17.64,0:00:20.00,Type,,0,0,0,,{\an5\pos(962,297)\fnBaskerville\fs54\fsp3.0\1c&HDDF5FF&\3c&H120D06&\3a&H5A&\bord2.3\blur5\shad0\fad(380,0)}Chongqing

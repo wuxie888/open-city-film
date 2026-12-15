@@ -1,0 +1,38 @@
+[Script Info]
+ScriptType: v4.00+
+PlayResX: 1920
+PlayResY: 1080
+ScaledBorderAndShadow: yes
+YCbCr Matrix: TV.709
+WrapStyle: 2
+
+[V4+ Styles]
+Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+Style: Type,Baskerville,56,&H00FFFFFF,&HFFFFFFFF,&H76000000,&H96000000,0,0,0,0,100,100,0,0,1,0,0,5,0,0,0,1
+
+[Events]
+Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+Dialogue: 0,0:00:00.00,0:00:01.88,Type,,0,0,0,,{\an5\pos(961,137)\fnBaskerville\fs63\fsp1.1\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}Mount Qingcheng
+Dialogue: 0,0:00:00.00,0:00:01.88,Type,,0,0,0,,{\an5\pos(963,201)\fnSongti SC\fs45\fsp5.2\1c&H251916&\3c&HFFFBF4&\3a&H63&\bord3.6\blur6\shad0}青城山
+Dialogue: 0,0:00:01.88,0:00:03.20,Type,,0,0,0,,{\an5\pos(961,114)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Lotus Dew
+Dialogue: 0,0:00:01.88,0:00:03.20,Type,,0,0,0,,{\an5\pos(963,178)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}荷上珠
+Dialogue: 0,0:00:03.20,0:00:04.08,Type,,0,0,0,,{\an5\pos(961,121)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Rain on Bamboo
+Dialogue: 0,0:00:03.20,0:00:04.08,Type,,0,0,0,,{\an5\pos(963,185)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}雨打竹
+Dialogue: 0,0:00:04.08,0:00:06.44,Type,,0,0,0,,{\an5\pos(961,116)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Panda Nap
+Dialogue: 0,0:00:04.08,0:00:06.44,Type,,0,0,0,,{\an5\pos(963,180)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}熊猫午睡
+Dialogue: 0,0:00:06.44,0:00:07.96,Type,,0,0,0,,{\an5\pos(961,124)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Silk and Stitches
+Dialogue: 0,0:00:06.44,0:00:07.96,Type,,0,0,0,,{\an5\pos(963,188)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}锦与绣
+Dialogue: 0,0:00:07.96,0:00:10.36,Type,,0,0,0,,{\an5\pos(961,129)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Sichuan Opera
+Dialogue: 0,0:00:07.96,0:00:10.36,Type,,0,0,0,,{\an5\pos(963,193)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}川戏
+Dialogue: 0,0:00:10.36,0:00:11.88,Type,,0,0,0,,{\an5\pos(961,117)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Pepper and Chilli
+Dialogue: 0,0:00:10.36,0:00:11.88,Type,,0,0,0,,{\an5\pos(963,181)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}麻辣
+Dialogue: 0,0:00:11.88,0:00:12.76,Type,,0,0,0,,{\an5\pos(961,111)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Dandan Noodles
+Dialogue: 0,0:00:11.88,0:00:12.76,Type,,0,0,0,,{\an5\pos(963,175)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}担担面
+Dialogue: 0,0:00:12.76,0:00:14.04,Type,,0,0,0,,{\an5\pos(961,113)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Mahjong
+Dialogue: 0,0:00:12.76,0:00:14.04,Type,,0,0,0,,{\an5\pos(963,177)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}搓麻将
+Dialogue: 0,0:00:14.04,0:00:16.04,Type,,0,0,0,,{\an5\pos(961,104)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Gaiwan Tea
+Dialogue: 0,0:00:14.04,0:00:16.04,Type,,0,0,0,,{\an5\pos(963,168)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}盖碗茶
+Dialogue: 0,0:00:16.04,0:00:17.12,Type,,0,0,0,,{\an5\pos(961,123)\fnBaskerville\fs63\fsp1.1\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}Tea Garden
+Dialogue: 0,0:00:16.04,0:00:17.12,Type,,0,0,0,,{\an5\pos(963,187)\fnSongti SC\fs45\fsp5.2\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0}茶园
+Dialogue: 0,0:00:17.12,0:00:20.00,Type,,0,0,0,,{\an5\pos(970,152)\fnSongti SC\fs106\fsp19.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}留把竹椅
+Dialogue: 0,0:00:17.12,0:00:20.00,Type,,0,0,0,,{\an5\pos(962,248)\fnBaskerville\fs57\fsp3.0\1c&HDDF3FF&\3c&H0F0703&\3a&H47&\bord4.1\blur7\shad0\fad(390,0)}Chengdu

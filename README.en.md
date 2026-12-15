@@ -41,6 +41,19 @@ python3 scripts/render.py chongqing --out exports/chongqing.mp4
 
 The installer checks the archive and each extracted file against [assets.json](assets.json). The renderer writes a new 1080p H.264 film at 25 fps with stereo foley and bilingual titles. Choose a new output name for each run.
 
+<details>
+<summary>Clone only the production files and skip the web previews</summary>
+
+```sh
+git clone --filter=blob:none --sparse --depth 1 https://github.com/wuxie888/open-city-film.git
+cd open-city-film
+git sparse-checkout set scripts work tests
+python3 scripts/assets.py chongqing
+python3 scripts/render.py chongqing --out exports/chongqing.mp4
+```
+
+</details>
+
 | Task | Command |
 | --- | --- |
 | See available cities and sizes | `python3 scripts/assets.py --list` |

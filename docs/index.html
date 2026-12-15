@@ -13,7 +13,7 @@
 <meta property="og:image" content="https://wuxie888.github.io/open-city-film/images/cover.jpg">
 <meta name="twitter:card" content="summary_large_image">
 <link rel="icon" href="mark.svg">
-<link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="style.css?v=2">
 </head>
 <body>
 <header>
@@ -29,6 +29,7 @@
  <div class="theatre" id="theatre">
   <video id="film" playsinline preload="metadata" aria-label="十城一弧" poster="images/chongqing.jpg" src="films/chongqing.mp4"></video>
   <button id="start" type="button" aria-label="播放"><span></span></button>
+  <output id="buffer" role="status" hidden></output>
   <output id="clock">00:20</output>
  </div>
  <article>
@@ -36,7 +37,7 @@
   <h2 id="title" aria-live="polite">一呼过江</h2>
   <div id="subtitle" lang="en">One Call Across the River</div>
   <p id="summary">朝天门的红桥拱起，索道从江面划过。沿着缆绳望过去，洪崖洞亮灯了。</p>
-  <div class="actions"><a id="download" href="films/chongqing.mp4"></a><a id="materials" href="https://github.com/wuxie888/open-city-film/releases"></a></div>
+  <div class="actions"><a id="download" href="https://github.com/wuxie888/open-city-film/releases/download/v1.0.0/chongqing.mp4">下载单片 1080p</a><a id="materials" href="https://github.com/wuxie888/open-city-film/releases/download/v1.0.0/assets-chongqing.zip">创作素材 ZIP</a></div>
  </article>
 </section>
 <p role="alert" id="error" hidden></p>
@@ -47,5 +48,5 @@
 </main>
 <footer><a id="mobilefilm" href="https://github.com/wuxie888/open-city-film/releases/download/v1.0.0/open-city-film-720p.mp4">下载合辑 ↓</a><p id="credit">Open City Film contributors</p><a id="license" href="https://github.com/wuxie888/open-city-film/blob/main/MEDIA.md">CC BY 4.0 ↗</a></footer>
 <noscript>请打开 JavaScript 或<a href="https://github.com/wuxie888/open-city-film/releases">下载影片</a>。</noscript>
-<script src="screen.js"></script>
+<script src="screen.js?v=2"></script>
 </body></html>

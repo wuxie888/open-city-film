@@ -67,3 +67,5 @@ html[lang=en] .tile em{display:none}
 #mobilefilm{display:none}
 @media(max-width:610px){html[lang=en] #mobilefilm{display:inline-block;margin:0 0 10px;font-weight:500}}
 @media(max-width:374px){#mobilefilm{display:inline-block;margin:0 0 10px;font-weight:500}}
+#buffer{position:absolute;bottom:20%;left:50%;transform:translateX(-50%);pointer-events:none;white-space:nowrap;color:white;background:#151413cf;padding:5px 12px;border-radius:3px;font-size:clamp(11px,1.2vw,14px);max-width:95%;text-align:center}
+.tile .cut:not([src]){visibility:hidden}

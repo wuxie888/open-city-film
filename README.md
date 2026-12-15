@@ -41,6 +41,19 @@ python3 scripts/render.py 重庆 --out exports/一呼过江.mp4
 
 输出是带中英字卡和拟音的 1080p、25 fps 短片。下载器会核对压缩包和每个素材的 SHA-256。再次运行时，请给新片取一个新文件名。
 
+<details>
+<summary>只需要渲染工程，想跳过网页预览视频？</summary>
+
+```sh
+git clone --filter=blob:none --sparse --depth 1 https://github.com/wuxie888/open-city-film.git
+cd open-city-film
+git sparse-checkout set scripts work tests
+python3 scripts/assets.py chongqing
+python3 scripts/render.py chongqing --out exports/chongqing.mp4
+```
+
+</details>
+
 | 想做的事 | 入口 |
 | --- | --- |
 | 只下某一城 | `python3 scripts/assets.py --list` 查看拼音标识和体积，支持中文名 |

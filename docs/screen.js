@@ -56,7 +56,18 @@ function caption() {
   Array.from(el("cities").children).forEach((item, i) => item.setAttribute("aria-current", i === active));
 }
 
+let bufferTimer;
+function buffering(waiting) {
+  clearTimeout(bufferTimer);
+  el("buffer").hidden = !waiting;
+  if (!waiting) return;
+  el("buffer").textContent = tr("正在缓冲…", "Buffering…");
+  bufferTimer = setTimeout(() => {
+    el("buffer").textContent = tr("网络较慢，也可下载单片", "Slow connection. Download available below.");
+  }, 8000);
+}
 function controls(on) {
+  buffering(false);
   el("theatre").classList.toggle("on", on);
   video.controls = on;
 }
@@ -69,10 +80,15 @@ async function play() {
   const id = active;
   el("error").hidden = true;
   if (video.error) video.load();
+  controls(true);
+  buffering(true);
   try {
     await video.play();
+    if (id === active && !video.paused && video.readyState >= 3) buffering(false);
   } catch (e) {
-    if (active === id && e.name !== "AbortError" && e.name !== "NotAllowedError") errorMessage();
+    if (active !== id || e.name === "AbortError") return;
+    if (e.name === "NotAllowedError") controls(false);
+    else errorMessage();
   }
 }
 function select(i, autoplay = false) {
@@ -81,8 +97,11 @@ function select(i, autoplay = false) {
     video.pause();
     controls(false);
     el("error").hidden = true;
-    video.poster = "images/" + cities[i][0] + ".jpg";
-    video.src = "films/" + cities[i][0] + ".mp4";
+    const source = "films/" + cities[i][0] + ".mp4";
+    if (video.getAttribute("src") !== source) {
+      video.poster = "images/" + cities[i][0] + ".jpg";
+      video.src = source;
+    }
     caption();
   }
   if (autoplay) {
@@ -109,8 +128,13 @@ function menu() {
     tile.type = "button";
     tile.className = "tile";
     tile.setAttribute("aria-label", tr("播放 " + cn + " " + name, "Play " + city + " · " + title));
-    tile.innerHTML = '<figure><img alt="" src="images/' + slug + '-sm.jpg"><img alt="" class="cut" src="images/' + slug + '-cut.jpg"></figure>' +
+    tile.innerHTML = '<figure><img loading="lazy" fetchpriority="low" alt="" src="images/' + slug + '-sm.jpg"><img alt="" class="cut" data-src="images/' + slug + '-cut.jpg"></figure>' +
       '<span class="info"><span class="index">' + number(i) + '</span><strong>' + tr(cn,city) + '</strong><em>' + name + '</em></span>';
+    tile.addEventListener("pointerenter", e => {
+      if (e.pointerType === "touch" || matchMedia("(prefers-reduced-motion: reduce)").matches) return;
+      const cut = tile.querySelector(".cut");
+      if (!cut.src) cut.src = cut.dataset.src;
+    });
     tile.addEventListener("click", () => {
       select(i, true);
       const box = video.getBoundingClientRect();
@@ -126,6 +150,8 @@ el("continuous").addEventListener("click", e => {
   button.setAttribute("aria-pressed", button.getAttribute("aria-pressed") !== "true");
 });
 video.addEventListener("playing", () => controls(true));
+video.addEventListener("waiting", () => { if (!video.paused) buffering(true); });
+video.addEventListener("pause", () => buffering(false));
 video.addEventListener("error", errorMessage);
 video.addEventListener("ended", () => {
   if (el("continuous").getAttribute("aria-pressed") === "true" && active + 1 < cities.length) {
